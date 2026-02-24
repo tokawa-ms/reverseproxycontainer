@@ -1,0 +1,22 @@
+# VCS
+.git/
+.gitignore
+
+# Docs and local tooling
+README*.md
+.vscode/
+.idea/
+
+# Environment/secrets
+.env
+.env.*
+!.env.example
+
+# Logs/temp
+*.log
+*.tmp
+*.bak
+
+# OS artifacts
+.DS_Store
+Thumbs.db

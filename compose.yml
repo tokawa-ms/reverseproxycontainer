@@ -1,0 +1,7 @@
+services:
+  reverse-proxy:
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      - URL=${URL:-http://example.com}
